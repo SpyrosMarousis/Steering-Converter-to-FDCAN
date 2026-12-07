@@ -1,0 +1,21 @@
+# ===== KiCad internal history & backups =====
+.history/
+_restore_backup_*/
+*-backups/
+
+# ===== KiCad temporary / generated files =====
+*.lck
+~*
+_autosave-*
+*.bak
+*-bak
+fp-info-cache
+
+# ===== Personal view settings =====
+*.kicad_prl
+
+# ===== Windows clutter =====
+Thumbs.db
+desktop.ini
+
+Mouser Part List.xlsx
