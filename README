@@ -1,0 +1,4 @@
+README TEST 10101
+   The boards purpose is to convert the SPI communication protocol the steering sensor uses to an FDCAN 
+message that will be transmitted to the vessels network in ordered to be received by the VSU and other
+devices in the network.
